@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/WEBLAB6/static/css/main.1f58fdc5.css",
+    "main.js": "/WEBLAB6/static/js/main.295bffdf.js",
+    "static/js/453.364f270c.chunk.js": "/WEBLAB6/static/js/453.364f270c.chunk.js",
+    "index.html": "/WEBLAB6/index.html",
+    "main.1f58fdc5.css.map": "/WEBLAB6/static/css/main.1f58fdc5.css.map",
+    "main.295bffdf.js.map": "/WEBLAB6/static/js/main.295bffdf.js.map",
+    "453.364f270c.chunk.js.map": "/WEBLAB6/static/js/453.364f270c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f58fdc5.css",
+    "static/js/main.295bffdf.js"
+  ]
+}
